@@ -24,4 +24,6 @@ end
 
 group :development do
   gem "web-console"
+  gem "chusaku", require: false # Controller annotations
+  gem "annotate" # Annotate models, routes, fixtures, etc.
 end
